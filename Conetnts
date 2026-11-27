@@ -1,0 +1,46 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Diorama Brand</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+            text-align: center;
+        }
+        header {
+            padding: 70px 20px;
+            background: #202020;
+        }
+        h1 {
+            font-size: 42px;
+        }
+        .tagline {
+            color: #bbb;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .card {
+            background: #222;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 12px;
+        }
+        footer {
+            padding: 25px;
+            color: #888;
+            background: #080808;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>YOUR BRAND NAME</h1>
+        <p class="tagline">1/12 Scale Dioramas for Action Figure Collectors</p>
+    </header>
